@@ -1,10 +1,22 @@
 {
     "portfolio": [
         {
+            "cover": "/portfolio/Workout.jpg",
+            "title": "Beasto: Workout Tracker",
+            "description": "Java, Spring Boot, Spring Security, JPA, React, MySQL, Docker",
+            "url": "https://github.com/Arsany-Naim/beasto-workout-tracker"
+        },
+        {
             "cover": "/portfolio/EduCode.jpeg",
             "title": "EduCode: Educational Game",
             "description": "Spring boot, Flask, Microservices, Unity, PostgreSQL",
             "url": ""
+        },
+        {
+            "cover": "/portfolio/EduCode.jpeg",
+            "title": "Nexora: Digital Services Platform",
+            "description": "C#, ASP.NET Core, Angular, SQL Server",
+            "url": "https://github.com/Arsany-Naim/nexora-digital-services-platform"
         },
         {
             "cover": "/portfolio/Kerri.png",

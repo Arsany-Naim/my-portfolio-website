@@ -88,14 +88,14 @@ const Home = () => {
             /> 
 
           </h1>
-          <h2>CS Senior @MIU | Ex-Intern @Deloitte</h2>
+          <h2>CS Grad @MIU | Ex-Intern @Deloitte</h2>
 
           <div className="cta-row">
             <Link to="/contact" className="flat-button">
               CONTACT ME
             </Link>
             <a
-              href="https://drive.google.com/file/d/1_gOlC8KOHXjUyqzFDS2HvkLqWVxKuErw/view?usp=sharing"
+              href="https://drive.google.com/file/d/15tNooXMTaGcGibB12ViFnustn7HM8NmL/view?usp=sharing"
               target="_blank"
               rel="noreferrer"
               className="flat-button flat-button--secondary"

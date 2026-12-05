@@ -9,13 +9,24 @@ const EXPERIENCES = [
     items: [
       {
         role: 'Software Engineer Intern',
-        company: 'Deloitte',
-        period: 'Jul 2025 – Aug 2025',
+        company: 'FlairsTech',
+        period: 'Jul 2026 – Oct 2026',
         bullets: [
-          'Developed Python scripts to clean, merge, and normalize IIoT telemetry data from multiple factory devices, improving data accuracy and processing time.',
-          'Built a Tableau dashboard to visualize machine performance across 4 global sites, helping engineers detect recurring failures and reliability issues faster.',
-          'Prepared a client proposal for a real-time manufacturing dashboard, including technical architecture, timelines, and resource planning.',
-          "Analyzed cybersecurity logs to identify unusual network patterns and potential intranet attacks, supporting the security team's monitoring process.",
+          'Built pre-execution guardrails for an internal AI delivery platform designed for 1,200+ employees. AI agents can’t act on a spec until it passes validation checks and human sign-off.',
+          'Designed a 4-layer REST backend with 8+ endpoints and 4 data models. Wrote 3 validation gates as pure, testable functions that fail closed, meaning a missing check blocks execution instead of passing silently.',
+          'Developed a RAG pipeline (LangChain.js) that turns project chat history into structured specs and decision records, and connected it to the guardrails through an adapter layer, letting the team build in parallel.',
+          'Integrated 15+ feature branches across a 9-person team, validated the system with 20+ Postman API test cases and demoed it to the CEO.',
+        ],
+      },
+      {
+        role: 'Software Engineer Intern',
+        company: 'Deloitte',
+        period: 'Jul 2025 – Sep 2025',
+        bullets: [
+          'Integrated an internal manufacturing analytics app with the company’s SSO server, replacing separate per-app logins with single sign-on for all employees.',
+          'Created an interactive Tableau dashboard that surfaced 10+ recurring failure patterns across 6 global sites, so engineers could triage reliability issues without reading raw logs.',
+          'Wrote a client proposal for real-time manufacturing analytics (architecture, timeline, resourcing) that was reused as the template for 2 follow-up engagements.',
+          'Completed training sessions in software engineering, AI and cloud, then applied them in an enterprise project.',
         ],
       },
     ],
